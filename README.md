@@ -1,16 +1,23 @@
-## Hi there 👋
+Olá! Eu sou o Kevin 👋
 
-<!--
-**kevinsilvaoliveira67/kevinsilvaoliveira67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de programação e estou iniciando minha jornada na área de desenvolvimento Front-end.
 
-Here are some ideas to get you started:
+Atualmente, participo do Programa Trilhas Inova, onde venho desenvolvendo meus conhecimentos em tecnologia e colocando em prática o que aprendo por meio de projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Atualmente estou estudando
+
+HTML, CSS e JavaScript.
+
+Desenvolvimento Front-end.
+
+Análise de dados e criação de dashboards.
+
+💻 Projetos
+
+Alguns dos projetos que desenvolvi durante meus estudos estão disponíveis no meu portfólio.
+
+📫 Onde me encontrar
+
+GitHub
+
+Portfólio
